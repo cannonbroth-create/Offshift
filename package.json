@@ -1,1 +1,1 @@
-{"name":"offshift","version":"0.1.0","private":true,"scripts":{"start":"node server.js"},"engines":{"node":">=20"}}
+{"name":"offshift","version":"0.4.0","private":true,"scripts":{"start":"node server.js"},"engines":{"node":">=22"},"dependencies":{"pg":"^8.16.3"}}
